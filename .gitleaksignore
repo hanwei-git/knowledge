@@ -1,0 +1,4 @@
+# False positives in historical URL-redaction comments (literal syntax examples).
+dfb6ad194db1964d396240eba22029aa34f6975e:src/core/secretScanner.ts:url-with-credentials:98
+38d5cff564e09dc8f067b89467ed708ac2daa8f4:src/core/secretScanner.ts:url-with-credentials:28
+38d5cff564e09dc8f067b89467ed708ac2daa8f4:src/core/secretScanner.ts:url-with-credentials:29
